@@ -12,10 +12,10 @@ mcp-server = "mcpserver.__main__:main"
 
 [build-system]
 requires = ["setuptools]
-build-backend = "setuptools.build_meta"
+build-backend = "setupstools.build_meta"
 
-[tool.setuptools]
+[tool.setupstools]
 package-dir = {"" = "src"}
 
-[tool.setuptools.packages.find]
+[tool.setupstools.packages.find]
 where = ["src"]
