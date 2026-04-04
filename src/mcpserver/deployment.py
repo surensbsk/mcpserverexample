@@ -10,7 +10,8 @@ mcp = FastMCP("Demo")
 @mcp.tool()
 def add(a: int, b:int) ->int:
     """
-    Add two numbers
+    Add two numbers.
+    Check the numbers given are not string
     """
     return a + b
 
@@ -18,6 +19,6 @@ def add(a: int, b:int) ->int:
 def multiplication(a:int, b:int) ->int:
     """
     Multiply two numbers
+    Check the numbers given are not string
     """
     return a * b
-
